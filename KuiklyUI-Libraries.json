@@ -1839,5 +1839,21 @@
     "Ohos": true,
     "Js": true,
     "sDynamic": false
+  },
+  {
+    "githubUrl": "https://github.com/leitingzi/kuiklydemo",
+    "examples": [
+      "https://github.com/leitingzi/kuiklydemo"
+    ],
+    "componentName": "KuiklyTemplateProject",
+    "componentDescription": "基于 Kuikly 的多端模板工程。在shared中编写一套业务代码，可同时运行到Android、iOS、macOS、HarmonyOS、H5 和微信小程序等平台。",
+    "componentType": "Demo",
+    "developer": "leitingzi",
+    "Android": true, 
+    "iOS": true, 
+    "Ohos": true, 
+    "Js": true, 
+    "Macos": true, 
+    "sDynamic": false
   }
 ]
